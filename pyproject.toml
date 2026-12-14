@@ -1,0 +1,13 @@
+[project]
+name = "tmpd"
+version = "0.1.0"
+description = "Run a bash shell in a temporary directory that is removed on exit"
+requires-python = ">=3.9"
+dependencies = ["click", "sh"]
+
+[project.scripts]
+tmpd = "tmpd:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
